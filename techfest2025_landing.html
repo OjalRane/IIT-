@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Techfest 2025 — IIT Bombay | Fuel the Engine of Asia's Tech Movement</title>
+  <meta name="description" content="Techfest 2025 — join Asia's largest science & technology festival. Workshops, hackathons, exhibitions and more.">
+
+  <style>
+    :root {
+      --bg1: #0f1724;
+      --bg2: #071033;
+      --accent1: #00e5ff;
+      --accent2: #8b5cf6;
+      --glass: rgba(255,255,255,0.06);
+    }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    html, body { height: 100%; }
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: radial-gradient(1200px 600px at 10% 20%, rgba(139,92,246,0.12), transparent 12%),
+                  radial-gradient(1000px 500px at 90% 80%, rgba(0,229,255,0.08), transparent 12%),
+                  linear-gradient(180deg, var(--bg1), var(--bg2));
+      color: #e6f0ff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 40px;
+      position: relative;
+    }
+
+    /* include the external svg images as decorative background (optional) */
+    .bg-decor-1 {
+      position: absolute;
+      top: 10%;
+      left: 5%;
+      width: 150px;
+      opacity: 0.6;
+      pointer-events: none;
+    }
+    .bg-decor-2 {
+      position: absolute;
+      bottom: 15%;
+      right: 10%;
+      width: 180px;
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 980px;
+      border-radius: 18px;
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,white,0.01));
+      box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px) saturate(120%);
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px,4.2vw,44px);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .kicker {
+      display: inline-block;
+      font-weight: 600;
+      font-size: 13px;
+      background: linear-gradient(90deg, var(--accent1), var(--accent2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 10px;
+    }
+    .desc {
+      color: rgba(230,240,255,0.85);
+      margin-bottom: 20px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    .btn {
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, var(--accent1), var(--accent2));
+      color: #022;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      box-shadow: 0 6px 18px rgba(11,22,64,0.48);
+    }
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.06);
+      color: inherit;
+      padding: 10px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .cta { margin-top: 20px; }
+
+    .qr-wrap {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 6px 20px rgba(3,7,26,0.6);
+    }
+    .qr-wrap img {
+      width: 210px;
+      height: 210px;
+      border-radius: 10px;
+    }
+    .qr-wrap small {
+      margin-top: 8px;
+      color: rgba(230,240,255,0.7);
+      font-size: 13px;
+    }
+
+    .meta {
+      margin-top: 18px;
+      font-size: 13px;
+      color: rgba(230,240,255,0.65);
+    }
+
+    @media (max-width: 880px) {
+      .card {
+        grid-template-columns: 1fr;
+        padding: 28px;
+      }
+      .qr-wrap {
+        order: -1;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- decorative SVGs from provided URLs -->
+  <img class="bg-decor-1" src="https://ca.techfest.org/static/media/blueCircle3.ffa18dc67cccdf92c6423abad666a6af.svg" alt="" aria-hidden="true">
+  <img class="bg-decor-2" src="https://ca.techfest.org/static/media/blueCircle3.ffa18dc67cccdf92c6423abad666a6af.svg" alt="" aria-hidden="true">
+
+  <main class="card">
+
+    <section class="hero">
+      <div class="kicker">Techfest • IIT Bombay — 2025</div>
+      <h1>Be the developer who fuels the engine<br>of Asia’s biggest tech movement.</h1>
+      <p class="desc">Join Techfest 2025 to compete, collaborate and create — from hackathons to competitions, workshops, exhibitions, and speaker sessions. Represent your campus and build meaningful connections.</p>
+
+      <div class="cta">
+        <a class="btn" href="#qr">Scan & Register</a>
+        <a class="btn secondary" href="#details">Event Details</a>
+      </div>
+
+      <p class="meta">Dates: December 2025 • Location: IIT Bombay</p>
+    </section>
+
+    <aside class="qr-wrap" id="qr">
+      <img src="C:/Users/Matrix/Desktop/HTML/Bonus Task.png" alt="Techfest 2025 QR Code">
+      <small>Scan the QR to register</small>
+    </aside>
+
+    <!-- Optional: Event details section -->
+    <section id="details" style="grid-column:1/-1; margin-top:40px; color:rgba(230,240,255,0.9); font-size:14px;">
+      <h2>What to Expect</h2>
+      <ul>
+        <li>Hackathons & Coding Competitions</li>
+        <li>Workshops & Technical Sessions</li>
+        <li>Exhibitions & Showcases</li>
+        <li>Speaker Talks & Networking Sessions</li>
+      </ul>
+    </section>
+
+  </main>
+
+</body>
+</html>
